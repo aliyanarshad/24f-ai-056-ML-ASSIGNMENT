@@ -1,0 +1,127 @@
+{
+  "n_train": 712,
+  "n_test": 179,
+  "k_features": 6,
+  "kept_features": [
+    "sex_male",
+    "fare",
+    "pclass",
+    "age",
+    "sibsp",
+    "embarked_Q"
+  ],
+  "best_params_dt": {
+    "clf__ccp_alpha": 0.002,
+    "clf__max_depth": 8,
+    "clf__min_samples_leaf": 5
+  },
+  "best_params_svm": {
+    "clf__C": 1.0,
+    "clf__gamma": 0.5
+  },
+  "dt_unpruned": {
+    "train": 0.9803370786516854,
+    "test": 0.7932960893854749,
+    "depth": 23
+  },
+  "dt_pruned": {
+    "train": 0.8623595505617978,
+    "test": 0.770949720670391,
+    "cv": 0.807613513247316
+  },
+  "svm_default": {
+    "cv": 0.8146459174628188,
+    "train": 0.8426966292134831,
+    "test": 0.8100558659217877
+  },
+  "svm_tuned": {
+    "cv": 0.8258839751797499,
+    "train": 0.8581460674157303,
+    "test": 0.7877094972067039
+  },
+  "cv": {
+    "Decision Tree (pruned)": {
+      "mean": 0.807613513247316,
+      "std": 0.020398589640465422
+    },
+    "Naive Bayes": {
+      "mean": 0.7711119866049444,
+      "std": 0.034901558916941716
+    },
+    "SVM (tuned)": {
+      "mean": 0.8258839751797499,
+      "std": 0.013783173329045922
+    },
+    "Bagging": {
+      "mean": 0.7991431104107161,
+      "std": 0.012485237150072421
+    },
+    "Boosting (AdaBoost)": {
+      "mean": 0.7935979513444302,
+      "std": 0.020026968798097275
+    }
+  },
+  "test": [
+    {
+      "Model": "Decision Tree (pruned)",
+      "Accuracy": 0.7709,
+      "Precision": 0.7917,
+      "Recall": 0.5507,
+      "F1-score": 0.6496
+    },
+    {
+      "Model": "Naive Bayes",
+      "Accuracy": 0.7654,
+      "Precision": 0.6753,
+      "Recall": 0.7536,
+      "F1-score": 0.7123
+    },
+    {
+      "Model": "SVM (tuned)",
+      "Accuracy": 0.7877,
+      "Precision": 0.7541,
+      "Recall": 0.6667,
+      "F1-score": 0.7077
+    },
+    {
+      "Model": "Bagging",
+      "Accuracy": 0.7989,
+      "Precision": 0.7619,
+      "Recall": 0.6957,
+      "F1-score": 0.7273
+    },
+    {
+      "Model": "Boosting (AdaBoost)",
+      "Accuracy": 0.7877,
+      "Precision": 0.7313,
+      "Recall": 0.7101,
+      "F1-score": 0.7206
+    },
+    {
+      "Model": "Decision Tree (unpruned)",
+      "Accuracy": 0.7933,
+      "Precision": 0.7353,
+      "Recall": 0.7246,
+      "F1-score": 0.7299
+    },
+    {
+      "Model": "SVM (default)",
+      "Accuracy": 0.8101,
+      "Precision": 0.8302,
+      "Recall": 0.6377,
+      "F1-score": 0.7213
+    }
+  ],
+  "best_model": "Bagging",
+  "final_ensemble": "Bagging",
+  "best_cm": [
+    [
+      95,
+      15
+    ],
+    [
+      21,
+      48
+    ]
+  ]
+}
